@@ -6,9 +6,7 @@
 <meta name="description" content="Personal portfolio of Jared Nin A. Gabutan">
 <title>Jared Nin A. Gabutan | Portfolio</title>
 <style>}
-section.content{padding:65px 0;scroll-margin-top:85px}.heading{margin-bottom:28px}.heading h2,.goal h2{font-size:clamp(2.1rem,4vw,3.2rem);margin:8px 0;letter-spacing:-.05em}.about{display:grid;grid-template-columns:80px 1fr;gap:22px;padding:32px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.number{color:var(--teal);font:600 1.4rem 'Space Grotesk'}.about p,.card p,.goal p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.card{padding:24px 21px;border:1px solid var(--line);border-radius:14px;background:var(--panel);transition:.2s}.card:hover{transform:translateY(-5px);border-color:#8b7cff99}.icon{font-size:1.6rem}.card h3{font-size:1.08rem;margin:15px 0 7px}.card p{font-size:.92rem}.goal{padding:42px;border-radius:18px;background:linear-gradient(120deg,#17172b,#10252b);border:1px solid var(--line)}.goal p{max-width:650px}.goal .note{color:var(--teal);font-weight:600}footer{border-top:1px solid var(--line);color:var(--muted)}.foot{min-height:85px;display:flex;align-items:center;justify-content:space-between}
-@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.hero p:not(.eyebrow){margin-inline:auto}.art{min-height:280px}.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.container{width:calc(100% - 32px)}.menu{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#101420;padding:20px 24px;flex-direction:column;gap:14px}.nav-links.open{display:flex}.grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.goal{padding:27px}.foot{flex-direction:column;justify-content:center;gap:0;padding:15px}}
+
 </style>
 </head>
 <body>
